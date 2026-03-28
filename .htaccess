@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Set the base path for rewrite rules
+  RewriteBase /attendance_api/
+
+  # Redirect requests that are missing the base path
+  # This is a general rule and might need adjustment based on server config.
+  # It assumes that this .htaccess file is located in the /attendance_api/ directory
+  # and that requests might be incorrectly coming to the root.
+  
+  # The following lines are commented out as they are more advanced and might cause loops
+  # without careful conditions.
+  # RewriteCond %{REQUEST_URI} !^/attendance_api/
+  # RewriteRule ^(.*)$ /attendance_api/$1 [L,R=301]
+
+</IfModule>
